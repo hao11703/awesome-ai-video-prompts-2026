@@ -1,3 +1,5 @@
+[English](README.md) | [한국어](README.ko.md) | [日本語](README.ja.md) | [Camera & Lighting Cheatsheet](CAMERA-MOVEMENTS-2026.md)
+
 # Awesome AI Video Prompts (2026–2027) [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
 [![vflow.live](https://img.shields.io/badge/Playable%20Library-15%2C789%20Clips-10b981?style=flat-square)](https://vflow.live/)
@@ -19,6 +21,8 @@ Every prompt below links directly to a **real playable video output** and creato
 - **Interactive Prompt Builder & Shot Sequencer**: https://vflow.live/tools/prompt-builder/
 - **60 Free Downloadable 2026 Prompt Packs**: https://vflow.live/packs/
 - **2026 AI Video Prompt Data Report (`n = 15,789`) & Top 50 Creators**: https://vflow.live/2026-awards/
+- **Visual Camera & Lighting Glossary (24 Moves, Real Clips)**: https://vflow.live/tools/camera-glossary/ ([Cheat Sheet](CAMERA-MOVEMENTS-2026.md))
+- **Native Audio & Dialogue Prompt Guide**: https://vflow.live/guides/ai-video-audio-dialogue-prompts/ · **Structured JSON Prompt Guide**: https://vflow.live/guides/json-video-prompt-guide/
 - **12-Model Prompt Syntax Cheatsheet**: https://vflow.live/guides/ai-video-models-prompt-cheatsheet-2026/ · [Cross-Model Translator](https://vflow.live/tools/prompt-translator/) · [ComfyUI Frame & VRAM Calculator](https://vflow.live/tools/comfyui-video-calculator/)
 - **Late-Dec 2026 Model Hubs**: [Kling 4.5](https://vflow.live/prompts/kling-4-5/) · [Seedance 2.6](https://vflow.live/prompts/seedance-2-6/) · [Meta Muse Video 2](https://vflow.live/prompts/muse-video-2/) · [Wan 3.0 / Happy Wan](https://vflow.live/prompts/happy-wan/) · [Fake CCTV Guide](https://vflow.live/guides/fake-cctv-ai-video-prompts/)
 - **Multilingual Hubs & Native Guides**: [English](https://vflow.live/) · [한국어 (Korean)](https://vflow.live/ko/) ([Seedance·Kling](https://vflow.live/ko/seedance-kling-prompts/) · [가이드](https://vflow.live/ko/prompt-guide/)) · [日本語 (Japanese)](https://vflow.live/ja/) ([Seedance・Kling](https://vflow.live/ja/seedance-kling-prompts/) · [ガイド](https://vflow.live/ja/prompt-guide/))
