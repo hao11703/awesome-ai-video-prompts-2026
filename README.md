@@ -1,18 +1,27 @@
 # Awesome AI Video Prompts (2026–2027) [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-[![vflow.live](https://img.shields.io/badge/Playable%20Library-15,773%20Clips-10b981?style=flat-square)](https://vflow.live/)
+[![vflow.live](https://img.shields.io/badge/Playable%20Library-15%2C789%20Clips-10b981?style=flat-square)](https://vflow.live/)
 [![Blind Arena](https://img.shields.io/badge/Blind%20Arena-Guess%20the%20Model-f59e0b?style=flat-square)](https://vflow.live/arena/)
 [![MCP Server](https://img.shields.io/badge/MCP%20%2B%20Skills-hao11703%2Fvflow--mcp-0ea5e9?style=flat-square)](https://github.com/hao11703/vflow-mcp)
-[![ComfyUI Nodes](https://img.shields.io/badge/ComfyUI-5%20Workflows%20%2B%20Nodes-8b5cf6?style=flat-square)](https://github.com/hao11703/ComfyUI-vflow-prompts)
+[![ComfyUI Nodes](https://img.shields.io/badge/ComfyUI-6%20Workflows%20%2B%204%20Nodes-8b5cf6?style=flat-square)](https://github.com/hao11703/ComfyUI-vflow-prompts)
 
-A curated, evidence-first collection of **verified playable AI video prompts**, cross-model syntax rules, ComfyUI video workflows, MCP tools, and coding-agent skills for **Kling 4.5**, **Seedance 2.6 / 2.5**, **Wan 3.0**, **Meta Muse Video 2**, **LTX-2.5**, **Gemini Omni 1.2 Flash**, **MAGI-2**, **MiniMax H3**, **Veo 3**, and **Sora 2**.
+A curated, evidence-first collection of **verified playable AI video prompts**, cross-model syntax rules, ComfyUI video workflows, MCP tools, open JSON schema, and coding-agent skills for **Kling 4.5**, **Seedance 2.6 / 2.5**, **Wan 3.0 / Happy Wan**, **Meta Muse Video 2**, **LTX-2.5**, **Gemini Omni 1.2 Flash**, **MAGI-2**, **MiniMax H3**, **Veo 3**, and **Sora 2**.
 
-Every prompt below links directly to a **real playable video output** and creator credit on **[vflow.live](https://vflow.live/)** (`15,773` verified clips).
+Every prompt below links directly to a **real playable video output** and creator credit on **[vflow.live](https://vflow.live/)** (`15,789` verified clips).
 
+### Flagship Free Interactive Tools & Benchmarks (`$0`, Zero Login)
 - **Play the 10-Round Blind Arena (Guess the Model)**: https://vflow.live/arena/
-- **2026 AI Video Prompt Data Report (`n = 15,773`) & Top 50 Creators**: https://vflow.live/2026-awards/
-- **Free Tools**: [Cross-Model Prompt Translator](https://vflow.live/tools/prompt-translator/) · [Visual Prompt Builder](https://vflow.live/generator/) · [ComfyUI Frame & VRAM Calculator](https://vflow.live/tools/comfyui-video-calculator/) · [Verified Creators](https://vflow.live/creators/)
-- **Multilingual**: [English](https://vflow.live/) · [한국어 (Korean)](https://vflow.live/ko/) · [日本語 (Japanese)](https://vflow.live/ja/)
+- **8-Model Side-by-Side Showdown (`/vs/`)**: https://vflow.live/vs/ ([Kling vs Seedance](https://vflow.live/vs/kling-vs-seedance/) · [Wan 3 vs Kling](https://vflow.live/vs/wan-3-vs-kling/) · [Seedance vs Grok](https://vflow.live/vs/seedance-vs-grok-imagine/) · [MiniMax H3 vs Kling](https://vflow.live/vs/minimax-h3-vs-kling/))
+- **5-Question Model Picker Quiz**: https://vflow.live/tools/model-picker/
+- **AI Video Prompt Fixer & 0–100 Scorer**: https://vflow.live/tools/prompt-fixer/
+- **Prompt Card PNG Studio (Ray.so for AI Video Prompts)**: https://vflow.live/tools/prompt-card/
+- **Zero-Extension Browser Copilot (Bookmarklet + Userscript)**: https://vflow.live/tools/copilot/
+- **Interactive Prompt Builder & Shot Sequencer**: https://vflow.live/tools/prompt-builder/
+- **60 Free Downloadable 2026 Prompt Packs**: https://vflow.live/packs/
+- **2026 AI Video Prompt Data Report (`n = 15,789`) & Top 50 Creators**: https://vflow.live/2026-awards/
+- **12-Model Prompt Syntax Cheatsheet**: https://vflow.live/guides/ai-video-models-prompt-cheatsheet-2026/ · [Cross-Model Translator](https://vflow.live/tools/prompt-translator/) · [ComfyUI Frame & VRAM Calculator](https://vflow.live/tools/comfyui-video-calculator/)
+- **Late-Dec 2026 Model Hubs**: [Kling 4.5](https://vflow.live/prompts/kling-4-5/) · [Seedance 2.6](https://vflow.live/prompts/seedance-2-6/) · [Meta Muse Video 2](https://vflow.live/prompts/muse-video-2/) · [Wan 3.0 / Happy Wan](https://vflow.live/prompts/happy-wan/) · [Fake CCTV Guide](https://vflow.live/guides/fake-cctv-ai-video-prompts/)
+- **Multilingual Hubs & Native Guides**: [English](https://vflow.live/) · [한국어 (Korean)](https://vflow.live/ko/) ([Seedance·Kling](https://vflow.live/ko/seedance-kling-prompts/) · [가이드](https://vflow.live/ko/prompt-guide/)) · [日本語 (Japanese)](https://vflow.live/ja/) ([Seedance・Kling](https://vflow.live/ja/seedance-kling-prompts/) · [ガイド](https://vflow.live/ja/prompt-guide/))
 
 ---
 
@@ -81,9 +90,9 @@ Every prompt below links directly to a **real playable video output** and creato
 
 | Tool | Install / Link | What It Does |
 |---|---|---|
-| **vflow-mcp (MCP Server + CLI)** | `npx -y github:hao11703/vflow-mcp` | 7 MCP tools to search 15,770+ playable prompts, convert 11 models & calculate ComfyUI frames |
-| **Coding-Agent Prompt Skills** | `npx skills add hao11703/vflow-mcp` | Claude Code / Cursor / Codex / Antigravity skills (`ai-video-prompts`, `muse-video-prompt-skill`, `kling-4-5-prompt-skill`, `seedance-2-6-prompt-skill`) |
-| **Browser Prompt Copilot Userscript** | [1-Click Install](https://raw.githubusercontent.com/hao11703/vflow-mcp/main/userscript/vflow-prompt-copilot.user.js) | Floating "Real Video Prompts" drawer inside Kling, Hailuo, Runway, Grok, Dreamina & ComfyUI |
-| **ComfyUI Custom Nodes + 5 Workflows** | `comfy node install comfyui-vflow-prompts` | Live prompt browser, prompt converter, `8n+1`/`4n+1` legal frames + 5 downloadable `.json` workflows |
+| **vflow-mcp (`v2.2.0` MCP + `lint` CLI + Schema)** | `npx -y github:hao11703/vflow-mcp` | 8 MCP tools, Open JSON Schema (`Draft 2020-12`), `0–100` `lint` CLI, & 100-clip verified JSONL |
+| **Coding-Agent Prompt Skills + Assistant Packs** | `npx skills add hao11703/vflow-mcp` | 4 skills (`ai-video-prompts`, `muse-video-prompt-skill`, `kling-4-5`, `seedance-2-6`) + ChatGPT/Claude/Cursor packs |
+| **Browser Prompt Copilot (Userscript & Bookmarklet)** | [vflow.live/tools/copilot/](https://vflow.live/tools/copilot/) | Floating "Real Video Prompts" drawer inside Kling, Hailuo, Runway, Grok, Dreamina & ComfyUI |
+| **ComfyUI Custom Nodes + 6 Workflows (`v1.2.0`)** | `comfy node install comfyui-vflow-prompts` | Live prompt browser, `VFlowPromptFixer` (`0–100`), converter, `8n+1`/`4n+1` legal frames + 6 `.json` workflows |
 
 Maintained by **Kevin** (`support@vflow.live`) · License: MIT.
